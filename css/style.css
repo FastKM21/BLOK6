@@ -675,3 +675,11 @@ textarea {
   color: rgb(117, 117, 117);
   border-bottom: 2px solid rgb(117, 117, 117);
 }
+
+.otvoreno {
+  color: green;
+}
+
+.zatvoreno {
+  color: gray;
+}

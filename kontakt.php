@@ -1,14 +1,20 @@
-<?php 
+<?php
+/*
 $dan = (int) date ("N");
 $sat = (int) date ("G");
+*/
+$dan = 1; 
+$sat = 7;
 
-
-if ($dan >= 1 && $dan <=5 && $sat >= 8 && $sat <= 16){
+if ($dan >= 1 && $dan <=5 && $sat >= 8 && $sat < 16){
     $obavijest = "Otvoreno — radimo do 16:00";
-} elseif ($dan >= 6 && $dan <= 7 && $sat >= 9 && $sat <= 13) {
+    $klasa = "otvoreno";
+} elseif ($dan == 6 && $sat >= 9 && $sat < 13) {
     $obavijest = "Otvoreno — radimo do 13:00";
+    $klasa = "otvoreno";
 } else {
     $obavijest = "Zatvoreno";
+    $klasa = "zatvoreno";
 }
 ?>
 
@@ -98,7 +104,7 @@ include 'zaglavlje.php'; ?>
                         </tr>
                     </table>
                     <br>
-                    <p> <?php echo $obavijest; ?></p>
+                    <p class="<?php echo $klasa; ?>"><?php echo $obavijest; ?></p>
                 </div>
             </div>
         </section>
