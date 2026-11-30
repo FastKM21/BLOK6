@@ -1,10 +1,6 @@
 <?php
-/*
 $dan = (int) date ("N");
 $sat = (int) date ("G");
-*/
-$dan = 1; 
-$sat = 7;
 
 if ($dan >= 1 && $dan <=5 && $sat >= 8 && $sat < 16){
     $obavijest = "Otvoreno — radimo do 16:00";
@@ -19,7 +15,7 @@ if ($dan >= 1 && $dan <=5 && $sat >= 8 && $sat < 16){
 ?>
 
 <!DOCTYPE html>
-<!-- TSD-4RT | Marko Vuljanković | 22.09.2026. -->
+<!-- TSD-4RT | Marko Vuljanković | 30.11.2026. -->
 <html lang="hr">
 <head>
     <meta charset="UTF-8">
